@@ -3,10 +3,8 @@
 In this wiki you will find basic commants for the MCS1608 NODE.<br>
 Using terminal V1.0.2
 
-
 ## Utilities
 
-- `backoff`: backoff algorithm extracted from 
 - `encoding`: encoding and decoding between a `struct` and `map[string]string`
 - `grpc/interceptor`: gRPC interceptor that logs RPCs
 - `grpc/restartstream`: gRPC interceptor that restart streams when the underlying connection breaks and restores
